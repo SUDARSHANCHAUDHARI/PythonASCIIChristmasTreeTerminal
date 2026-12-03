@@ -6,6 +6,14 @@
 
 PythonASCIIChristmasTreeTerminal is a single Python script with no dependencies. A point-cloud tree grows whorl by whorl, then gets its tinsel, star, baubles, lights and presents while snow falls, and a MERRY CHRISTMAS message types itself out underneath. It draws in 24-bit colour with plain text characters. It is for anyone who wants a festive terminal.
 
+## Screenshots
+
+![PythonASCIIChristmasTreeTerminal screenshot 1](screenshots/screenshot-1.jpg)
+![PythonASCIIChristmasTreeTerminal screenshot 2](screenshots/screenshot-2.jpg)
+![PythonASCIIChristmasTreeTerminal screenshot 3](screenshots/screenshot-3.jpg)
+![PythonASCIIChristmasTreeTerminal screenshot 4](screenshots/screenshot-4.jpg)
+![PythonASCIIChristmasTreeTerminal screenshot 5](screenshots/screenshot-5.jpg)
+
 ## Overview
 
 The tree is a cloud of 3D points: needles, tinsel, lights and snow. Each frame turns the cloud, projects it onto the terminal grid, keeps the nearest point in each character cell and prints that cell's letter in its colour. The baubles are shaded by a key light, and snow sticks to the tree and builds a drift on the ground. The show loops every 45 seconds. Everything uses the Python standard library.
