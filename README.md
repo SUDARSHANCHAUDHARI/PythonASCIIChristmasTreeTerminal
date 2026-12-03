@@ -1,10 +1,10 @@
-# ASCIIChristmasTreeTerminal
+# PythonASCIIChristmasTreeTerminal
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3](https://img.shields.io/badge/python-3-blue) ![Terminal](https://img.shields.io/badge/platform-terminal-black)
 
 > A turning 3D Christmas tree drawn in coloured ASCII letters in your terminal, growing from the ground up and dressing itself with tinsel, baubles, lights, a star and presents.
 
-ASCIIChristmasTree is a single Python script with no dependencies. A point-cloud tree grows whorl by whorl, then gets its tinsel, star, baubles, lights and presents while snow falls, and a MERRY CHRISTMAS message types itself out underneath. It draws in 24-bit colour with plain text characters. It is for anyone who wants a festive terminal.
+PythonASCIIChristmasTreeTerminal is a single Python script with no dependencies. A point-cloud tree grows whorl by whorl, then gets its tinsel, star, baubles, lights and presents while snow falls, and a MERRY CHRISTMAS message types itself out underneath. It draws in 24-bit colour with plain text characters. It is for anyone who wants a festive terminal.
 
 ## Overview
 
@@ -25,8 +25,8 @@ The tree is a cloud of 3D points: needles, tinsel, lights and snow. Each frame t
 ## Usage
 
 ```sh
-git clone https://github.com/SUDARSHANCHAUDHARI/ASCIIChristmasTreeTerminal.git
-cd ASCIIChristmasTreeTerminal
+git clone https://github.com/SUDARSHANCHAUDHARI/PythonASCIIChristmasTreeTerminal.git
+cd PythonASCIIChristmasTreeTerminal
 ```
 
 From this folder:

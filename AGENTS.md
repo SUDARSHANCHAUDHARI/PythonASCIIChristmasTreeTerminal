@@ -1,8 +1,8 @@
-# ASCIIChristmasTreeTerminal Repository Instructions
+# PythonASCIIChristmasTreeTerminal Repository Instructions
 
 ## Scope
 
-ASCIIChristmasTree is a single Python 3 script, `xmas_tree.py`, that draws in the terminal with 24-bit ANSI colour. It uses the standard library only and has no build step. Do not add third-party packages, a framework, a backend or analytics unless the project owner explicitly asks.
+PythonASCIIChristmasTreeTerminal is a single Python 3 script, `xmas_tree.py`, that draws in the terminal with 24-bit ANSI colour. It uses the standard library only and has no build step. Do not add third-party packages, a framework, a backend or analytics unless the project owner explicitly asks.
 
 ## Behavior contracts
 
